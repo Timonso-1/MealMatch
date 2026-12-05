@@ -21,7 +21,12 @@ dependencies {
 
 android {
     namespace = "de.timonso.mealmatch"
-    compileSdk = libs.versions.android.compileSdk.get().toInt()
+    // Compose 1.13 requires compileSdk 37.1 or newer.
+    compileSdk {
+        version = release(libs.versions.android.compileSdk.get().toInt()) {
+            minorApiLevel = 1
+        }
+    }
 
     defaultConfig {
         applicationId = "de.timonso.mealmatch"
