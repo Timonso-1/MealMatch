@@ -6,7 +6,7 @@ plugins {
 	alias(libs.plugins.springDependencyManagement)
 }
 
-group = "de.timonso"
+group = "dev.timonso"
 version = "0.0.1-SNAPSHOT"
 
 java {
